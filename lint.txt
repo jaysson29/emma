@@ -1,0 +1,31 @@
+
+C:\Users\jbish\OneDrive\Desktop\portfolio-react\projects\emma\src\app\about\page.tsx
+   58:26  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+   58:38  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+   58:62  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  129:68  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  143:17  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  144:59  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\jbish\OneDrive\Desktop\portfolio-react\projects\emma\src\app\page.tsx
+   43:58  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+   43:75  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  141:44  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  142:25  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jbish\OneDrive\Desktop\portfolio-react\projects\emma\src\app\terms\page.tsx
+  7:3  warning  'Home' is defined but never used       @typescript-eslint/no-unused-vars
+  8:3  warning  'UserCheck' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jbish\OneDrive\Desktop\portfolio-react\projects\emma\src\app\testimonials\page.tsx
+  17:14  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  17:48  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jbish\OneDrive\Desktop\portfolio-react\projects\emma\src\components\Footer.tsx
+  26:18  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jbish\OneDrive\Desktop\portfolio-react\projects\emma\src\components\GalleryGrid.tsx
+  72:14  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+??? 16 problems (13 errors, 3 warnings)
+
